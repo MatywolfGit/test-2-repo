@@ -1,1 +1,1 @@
-# test-2-repo
+# test-2-repo, i dette prosjektet har eg testet
